@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SATURDAY_ASSIGNMENT/1.0.0": {
+        "runtime": {
+          "SATURDAY_ASSIGNMENT.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SATURDAY_ASSIGNMENT/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
